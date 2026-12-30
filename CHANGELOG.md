@@ -2,7 +2,13 @@
 
 All notable software changes are documented here.
 
-## [0.3.1] - release candidate
+## [0.3.2] - Prepared for release
+
+- Align package, citation and archive metadata for the paper-associated software distribution.
+- Include citation metadata, release notes and source tests in the source distribution.
+- Retain the v0.3.0 protocol and report schemas and the existing calculation code.
+
+## [0.3.1] - 2026-09-28
 
 ### Changed
 - Hardened report validation against non-finite values and inconsistent diagnostic counts.

@@ -10,4 +10,4 @@ __all__ = [
     "fit_gauge_reference",
     "gauge_fixed_route_reliance",
 ]
-__version__ = "0.3.1"
+__version__ = "0.3.2"

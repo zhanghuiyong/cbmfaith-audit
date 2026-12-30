@@ -2,9 +2,10 @@ cff-version: 1.2.0
 message: "If you use CBMFaith Audit, please cite this software release."
 title: "CBMFaith Audit"
 type: software
-version: "0.3.1"
+version: "0.3.2"
 license: MIT
 repository-code: "https://github.com/zhanghuiyong/cbmfaith-audit"
+url: "https://github.com/zhanghuiyong/cbmfaith-audit"
 authors:
   - family-names: Zhang
     given-names: Huiyong

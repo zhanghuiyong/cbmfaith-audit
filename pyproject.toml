@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cbmfaith-audit"
-version = "0.3.1"
+version = "0.3.2"
 description = "Observable faithfulness audits for concept bottleneck models"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -26,6 +26,7 @@ classifiers = [
 dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "scikit-learn>=1.3", "jsonschema>=4.20"]
 
 [project.urls]
+Archive = "https://doi.org/10.5281/zenodo.23025375"
 Repository = "https://github.com/zhanghuiyong/cbmfaith-audit"
 
 [project.optional-dependencies]

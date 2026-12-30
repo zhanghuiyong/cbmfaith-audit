@@ -8,9 +8,9 @@ These quantities are observational or model-level diagnostics unless a separate 
 
 ## Release
 
-Current software release: **v0.3.1**.
+Prepared software version: **v0.3.2**.
 
-The software package version is 0.3.1. The bundled machine-readable protocol and output schema remain at protocol/schema version **0.3.0**. This distinction is intentional.
+The software package version is 0.3.2. The bundled machine-readable protocol and output schema remain at protocol/schema version **0.3.0**. This distinction is intentional.
 
 ## Installation
 
@@ -31,7 +31,7 @@ python -m ruff check cbmfaith
 A pre-built wheel may also be installed:
 
 ```bash
-python -m pip install cbmfaith_audit-0.3.1-py3-none-any.whl
+python -m pip install cbmfaith_audit-0.3.2-py3-none-any.whl
 ```
 
 ## Command-line interfaces
@@ -77,7 +77,13 @@ The software does not include restricted patient data, model checkpoints, patien
 
 ## Citation
 
-Citation metadata is provided in `CITATION.cff`. Once a DOI-backed archival release is created, add the DOI to that file and to the release notes.
+Citation metadata is provided in `CITATION.cff`.
+
+Previous archived release: **CBMFaith Audit v0.3.1**  
+Zenodo record: https://zenodo.org/records/23025376  
+Previous version DOI: https://doi.org/10.5281/zenodo.23025376
+
+Archive series: https://doi.org/10.5281/zenodo.23025375. The version DOI for v0.3.2 is pending deposit.
 
 ## License
 
